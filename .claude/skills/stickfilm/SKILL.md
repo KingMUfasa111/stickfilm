@@ -1,6 +1,6 @@
 ---
 name: stickfilm
-description: Make a vertical 1080×1920, 30 fps, 50–62 s story short in the "flat ink stickmen in a painted 3D world" style with the deterministic three.js engine in this repo. Use when given a one-line idea to turn into a finished MP4 (script → script.json → film.json → build → QA), or when extending the engine (new set, pose, FX, lighting preset).
+description: Make a vertical 1080×1920, 30 fps, 50–62 s story short in the "flat ink stickmen in a painted 3D world" style with the deterministic three.js engine (it downloads the engine from GitHub if it is not already here). Use when given a one-line idea to turn into a finished MP4 (script → script.json → film.json → build → QA), or when extending the engine (new set, pose, FX, lighting preset).
 ---
 
 # Stick Film: flat ink stickmen in a painted 3D world
@@ -12,6 +12,21 @@ Treat every number here as a requirement. When something is ambiguous, pick what
 The reference stills are in the Style Bible PDF. Copy their **craft** (proportion, outline weight, light mood, camera height, caption placement) and never their **content** (characters, logos, sets, stories).
 
 ---
+
+## Setup: get the engine first (do this automatically, without asking)
+
+This skill needs the engine code, which lives at **https://github.com/KingMUfasa111/stickfilm**. If the working folder doesn't contain `engine/timeline.js`, set it up before doing anything else:
+
+```bash
+[ -f stickfilm/engine/timeline.js ] || git clone --depth 1 https://github.com/KingMUfasa111/stickfilm.git stickfilm
+cd stickfilm
+pip install -q -r requirements.txt
+[ -f tts_models/kokoro-dur.onnx ] || tools/get_models.sh
+```
+
+- If the clone fails because the repo is private or unreachable, ask the user to attach the `KingMUfasa111/stickfilm` repository to the session (or make it public).
+- The build also needs ffmpeg, Node 18+ and a Playwright Chromium. Cloud sessions already have them; elsewhere install them if missing (`npm i playwright && npx playwright install chromium`).
+- Work inside the `stickfilm` folder from then on. Save finished films somewhere the user can open, and remind them the container is temporary: push new films to the repo when they ask to keep them.
 
 ## 0. Quick start (the normal workflow)
 
