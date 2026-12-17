@@ -1,0 +1,8 @@
+node_modules/
+out/
+tts_models/
+films/*/audio/mix.wav
+__pycache__/
+*.pyc
+.DS_Store
+.claude/settings.local.json

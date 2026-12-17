@@ -1,0 +1,27 @@
+{
+  "voice": "am_michael",
+  "speed": 1.1,
+  "lines": [
+    {"beat":"HOOK",       "text":"Smoking on planes has been banned for decades.", "pause":0.15},
+    {"beat":"HOOK",       "text":"Yet by law, every airplane bathroom still needs an ashtray.", "pause":0.2},
+    {"beat":"HOOK",       "text":"But why?", "pause":0.35},
+    {"beat":"RULE",       "text":"The signs say no smoking.", "pause":0.1},
+    {"beat":"RULE",       "text":"The captain says no smoking.", "pause":0.1},
+    {"beat":"RULE",       "text":"Even the toilet says no smoking.", "pause":0.3},
+    {"beat":"SKEPTIC",    "text":"The new flight attendant spots the ashtray and laughs.", "pause":0.15},
+    {"beat":"SKEPTIC",    "text":"An ashtray? Who's gonna use that?", "voice":"af_heart", "speaker":"rookie", "pause":0.4},
+    {"beat":"ACTION",     "text":"That night, one passenger sneaks into the bathroom and lights up anyway.", "pause":0.25},
+    {"beat":"CONSEQUENCE","text":"The smoke alarm screams.", "pause":0.1},
+    {"beat":"CONSEQUENCE","text":"The crew bang on the door.", "pause":0.15},
+    {"beat":"CONSEQUENCE","text":"He opens it, and the cigarette is crushed out in the ashtray.", "pause":0.2},
+    {"beat":"CONSEQUENCE","text":"Instead of yelling, the captain looks relieved.", "pause":0.35},
+    {"beat":"PIVOT",      "text":"You see, the cigarette was never the real danger.", "pause":0.2},
+    {"beat":"MECHANISM",  "text":"Panicked smokers hide it in the closest hole: the trash bin.", "pause":0.15},
+    {"beat":"MECHANISM",  "text":"And that bin is stuffed with dry paper towels.", "pause":0.15},
+    {"beat":"MECHANISM",  "text":"One spark, and a fire starts inside the wall, where nobody can see it.", "pause":0.15},
+    {"beat":"MECHANISM",  "text":"And six miles up, there's nowhere to pull over.", "pause":0.25},
+    {"beat":"MECHANISM",  "text":"So engineers gave rule-breakers one safe place to put it out.", "pause":0.3},
+    {"beat":"BUTTON",     "text":"That ashtray isn't for people who follow the rules.", "pause":0.1},
+    {"beat":"BUTTON",     "text":"It's for the one who won't.", "pause":0.6}
+  ]
+}

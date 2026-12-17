@@ -1,0 +1,1514 @@
+{
+ "duration": 59.931,
+ "words": [
+  {
+   "w": "Smoking",
+   "t0": 0.225,
+   "t1": 0.625,
+   "line": 0,
+   "speaker": "narrator"
+  },
+  {
+   "w": "on",
+   "t0": 0.7,
+   "t1": 0.8,
+   "line": 0,
+   "speaker": "narrator"
+  },
+  {
+   "w": "planes",
+   "t0": 0.85,
+   "t1": 1.275,
+   "line": 0,
+   "speaker": "narrator"
+  },
+  {
+   "w": "has",
+   "t0": 1.325,
+   "t1": 1.525,
+   "line": 0,
+   "speaker": "narrator"
+  },
+  {
+   "w": "been",
+   "t0": 1.525,
+   "t1": 1.675,
+   "line": 0,
+   "speaker": "narrator"
+  },
+  {
+   "w": "banned",
+   "t0": 1.725,
+   "t1": 1.975,
+   "line": 0,
+   "speaker": "narrator"
+  },
+  {
+   "w": "for",
+   "t0": 2.025,
+   "t1": 2.125,
+   "line": 0,
+   "speaker": "narrator"
+  },
+  {
+   "w": "decades.",
+   "t0": 2.175,
+   "t1": 2.851,
+   "line": 0,
+   "speaker": "narrator"
+  },
+  {
+   "w": "Yet",
+   "t0": 3.063,
+   "t1": 3.188,
+   "line": 1,
+   "speaker": "narrator"
+  },
+  {
+   "w": "by",
+   "t0": 3.238,
+   "t1": 3.438,
+   "line": 1,
+   "speaker": "narrator"
+  },
+  {
+   "w": "law,",
+   "t0": 3.488,
+   "t1": 3.713,
+   "line": 1,
+   "speaker": "narrator"
+  },
+  {
+   "w": "every",
+   "t0": 4.113,
+   "t1": 4.338,
+   "line": 1,
+   "speaker": "narrator"
+  },
+  {
+   "w": "airplane",
+   "t0": 4.463,
+   "t1": 4.863,
+   "line": 1,
+   "speaker": "narrator"
+  },
+  {
+   "w": "bathroom",
+   "t0": 4.913,
+   "t1": 5.363,
+   "line": 1,
+   "speaker": "narrator"
+  },
+  {
+   "w": "still",
+   "t0": 5.413,
+   "t1": 5.638,
+   "line": 1,
+   "speaker": "narrator"
+  },
+  {
+   "w": "needs",
+   "t0": 5.688,
+   "t1": 5.888,
+   "line": 1,
+   "speaker": "narrator"
+  },
+  {
+   "w": "an",
+   "t0": 5.913,
+   "t1": 5.988,
+   "line": 1,
+   "speaker": "narrator"
+  },
+  {
+   "w": "ashtray.",
+   "t0": 6.188,
+   "t1": 6.649,
+   "line": 1,
+   "speaker": "narrator"
+  },
+  {
+   "w": "But",
+   "t0": 6.904,
+   "t1": 7.104,
+   "line": 2,
+   "speaker": "narrator"
+  },
+  {
+   "w": "why?",
+   "t0": 7.179,
+   "t1": 7.745,
+   "line": 2,
+   "speaker": "narrator"
+  },
+  {
+   "w": "The",
+   "t0": 8.15,
+   "t1": 8.225,
+   "line": 3,
+   "speaker": "narrator"
+  },
+  {
+   "w": "signs",
+   "t0": 8.3,
+   "t1": 8.625,
+   "line": 3,
+   "speaker": "narrator"
+  },
+  {
+   "w": "say",
+   "t0": 8.675,
+   "t1": 8.825,
+   "line": 3,
+   "speaker": "narrator"
+  },
+  {
+   "w": "no",
+   "t0": 8.875,
+   "t1": 9.05,
+   "line": 3,
+   "speaker": "narrator"
+  },
+  {
+   "w": "smoking.",
+   "t0": 9.125,
+   "t1": 9.844,
+   "line": 3,
+   "speaker": "narrator"
+  },
+  {
+   "w": "The",
+   "t0": 9.999,
+   "t1": 10.049,
+   "line": 4,
+   "speaker": "narrator"
+  },
+  {
+   "w": "captain",
+   "t0": 10.099,
+   "t1": 10.474,
+   "line": 4,
+   "speaker": "narrator"
+  },
+  {
+   "w": "says",
+   "t0": 10.524,
+   "t1": 10.724,
+   "line": 4,
+   "speaker": "narrator"
+  },
+  {
+   "w": "no",
+   "t0": 10.774,
+   "t1": 10.949,
+   "line": 4,
+   "speaker": "narrator"
+  },
+  {
+   "w": "smoking.",
+   "t0": 11.024,
+   "t1": 11.672,
+   "line": 4,
+   "speaker": "narrator"
+  },
+  {
+   "w": "Even",
+   "t0": 11.881,
+   "t1": 12.056,
+   "line": 5,
+   "speaker": "narrator"
+  },
+  {
+   "w": "the",
+   "t0": 12.081,
+   "t1": 12.131,
+   "line": 5,
+   "speaker": "narrator"
+  },
+  {
+   "w": "toilet",
+   "t0": 12.206,
+   "t1": 12.556,
+   "line": 5,
+   "speaker": "narrator"
+  },
+  {
+   "w": "says",
+   "t0": 12.606,
+   "t1": 12.806,
+   "line": 5,
+   "speaker": "narrator"
+  },
+  {
+   "w": "no",
+   "t0": 12.856,
+   "t1": 13.031,
+   "line": 5,
+   "speaker": "narrator"
+  },
+  {
+   "w": "smoking.",
+   "t0": 13.106,
+   "t1": 13.671,
+   "line": 5,
+   "speaker": "narrator"
+  },
+  {
+   "w": "The",
+   "t0": 14.051,
+   "t1": 14.101,
+   "line": 6,
+   "speaker": "narrator"
+  },
+  {
+   "w": "new",
+   "t0": 14.151,
+   "t1": 14.251,
+   "line": 6,
+   "speaker": "narrator"
+  },
+  {
+   "w": "flight",
+   "t0": 14.326,
+   "t1": 14.551,
+   "line": 6,
+   "speaker": "narrator"
+  },
+  {
+   "w": "attendant",
+   "t0": 14.576,
+   "t1": 14.926,
+   "line": 6,
+   "speaker": "narrator"
+  },
+  {
+   "w": "spots",
+   "t0": 14.976,
+   "t1": 15.326,
+   "line": 6,
+   "speaker": "narrator"
+  },
+  {
+   "w": "the",
+   "t0": 15.351,
+   "t1": 15.451,
+   "line": 6,
+   "speaker": "narrator"
+  },
+  {
+   "w": "ashtray",
+   "t0": 15.626,
+   "t1": 16.051,
+   "line": 6,
+   "speaker": "narrator"
+  },
+  {
+   "w": "and",
+   "t0": 16.101,
+   "t1": 16.176,
+   "line": 6,
+   "speaker": "narrator"
+  },
+  {
+   "w": "laughs.",
+   "t0": 16.226,
+   "t1": 16.851,
+   "line": 6,
+   "speaker": "narrator"
+  },
+  {
+   "w": "An",
+   "t0": 17.07,
+   "t1": 17.17,
+   "line": 7,
+   "speaker": "rookie"
+  },
+  {
+   "w": "ashtray?",
+   "t0": 17.32,
+   "t1": 17.77,
+   "line": 7,
+   "speaker": "rookie"
+  },
+  {
+   "w": "Who's",
+   "t0": 17.87,
+   "t1": 18.02,
+   "line": 7,
+   "speaker": "rookie"
+  },
+  {
+   "w": "gonna",
+   "t0": 18.045,
+   "t1": 18.195,
+   "line": 7,
+   "speaker": "rookie"
+  },
+  {
+   "w": "use",
+   "t0": 18.245,
+   "t1": 18.42,
+   "line": 7,
+   "speaker": "rookie"
+  },
+  {
+   "w": "that?",
+   "t0": 18.47,
+   "t1": 18.814,
+   "line": 7,
+   "speaker": "rookie"
+  },
+  {
+   "w": "That",
+   "t0": 19.273,
+   "t1": 19.448,
+   "line": 8,
+   "speaker": "narrator"
+  },
+  {
+   "w": "night,",
+   "t0": 19.498,
+   "t1": 19.823,
+   "line": 8,
+   "speaker": "narrator"
+  },
+  {
+   "w": "one",
+   "t0": 19.923,
+   "t1": 20.098,
+   "line": 8,
+   "speaker": "narrator"
+  },
+  {
+   "w": "passenger",
+   "t0": 20.173,
+   "t1": 20.798,
+   "line": 8,
+   "speaker": "narrator"
+  },
+  {
+   "w": "sneaks",
+   "t0": 20.923,
+   "t1": 21.248,
+   "line": 8,
+   "speaker": "narrator"
+  },
+  {
+   "w": "into",
+   "t0": 21.298,
+   "t1": 21.423,
+   "line": 8,
+   "speaker": "narrator"
+  },
+  {
+   "w": "the",
+   "t0": 21.448,
+   "t1": 21.498,
+   "line": 8,
+   "speaker": "narrator"
+  },
+  {
+   "w": "bathroom",
+   "t0": 21.548,
+   "t1": 22.273,
+   "line": 8,
+   "speaker": "narrator"
+  },
+  {
+   "w": "and",
+   "t0": 22.348,
+   "t1": 22.423,
+   "line": 8,
+   "speaker": "narrator"
+  },
+  {
+   "w": "lights",
+   "t0": 22.473,
+   "t1": 22.723,
+   "line": 8,
+   "speaker": "narrator"
+  },
+  {
+   "w": "up",
+   "t0": 22.798,
+   "t1": 22.898,
+   "line": 8,
+   "speaker": "narrator"
+  },
+  {
+   "w": "anyway.",
+   "t0": 22.998,
+   "t1": 23.459,
+   "line": 8,
+   "speaker": "narrator"
+  },
+  {
+   "w": "The",
+   "t0": 23.764,
+   "t1": 23.839,
+   "line": 9,
+   "speaker": "narrator"
+  },
+  {
+   "w": "smoke",
+   "t0": 23.914,
+   "t1": 24.239,
+   "line": 9,
+   "speaker": "narrator"
+  },
+  {
+   "w": "alarm",
+   "t0": 24.289,
+   "t1": 24.664,
+   "line": 9,
+   "speaker": "narrator"
+  },
+  {
+   "w": "screams.",
+   "t0": 24.714,
+   "t1": 25.309,
+   "line": 9,
+   "speaker": "narrator"
+  },
+  {
+   "w": "The",
+   "t0": 25.486,
+   "t1": 25.561,
+   "line": 10,
+   "speaker": "narrator"
+  },
+  {
+   "w": "crew",
+   "t0": 25.636,
+   "t1": 25.836,
+   "line": 10,
+   "speaker": "narrator"
+  },
+  {
+   "w": "bang",
+   "t0": 25.961,
+   "t1": 26.236,
+   "line": 10,
+   "speaker": "narrator"
+  },
+  {
+   "w": "on",
+   "t0": 26.286,
+   "t1": 26.386,
+   "line": 10,
+   "speaker": "narrator"
+  },
+  {
+   "w": "the",
+   "t0": 26.386,
+   "t1": 26.461,
+   "line": 10,
+   "speaker": "narrator"
+  },
+  {
+   "w": "door.",
+   "t0": 26.511,
+   "t1": 27.052,
+   "line": 10,
+   "speaker": "narrator"
+  },
+  {
+   "w": "He",
+   "t0": 27.257,
+   "t1": 27.332,
+   "line": 11,
+   "speaker": "narrator"
+  },
+  {
+   "w": "opens",
+   "t0": 27.457,
+   "t1": 27.832,
+   "line": 11,
+   "speaker": "narrator"
+  },
+  {
+   "w": "it,",
+   "t0": 27.882,
+   "t1": 28.207,
+   "line": 11,
+   "speaker": "narrator"
+  },
+  {
+   "w": "and",
+   "t0": 28.332,
+   "t1": 28.407,
+   "line": 11,
+   "speaker": "narrator"
+  },
+  {
+   "w": "the",
+   "t0": 28.432,
+   "t1": 28.482,
+   "line": 11,
+   "speaker": "narrator"
+  },
+  {
+   "w": "cigarette",
+   "t0": 28.557,
+   "t1": 28.957,
+   "line": 11,
+   "speaker": "narrator"
+  },
+  {
+   "w": "is",
+   "t0": 29.007,
+   "t1": 29.107,
+   "line": 11,
+   "speaker": "narrator"
+  },
+  {
+   "w": "crushed",
+   "t0": 29.182,
+   "t1": 29.507,
+   "line": 11,
+   "speaker": "narrator"
+  },
+  {
+   "w": "out",
+   "t0": 29.632,
+   "t1": 29.732,
+   "line": 11,
+   "speaker": "narrator"
+  },
+  {
+   "w": "in",
+   "t0": 29.757,
+   "t1": 29.832,
+   "line": 11,
+   "speaker": "narrator"
+  },
+  {
+   "w": "the",
+   "t0": 29.832,
+   "t1": 29.932,
+   "line": 11,
+   "speaker": "narrator"
+  },
+  {
+   "w": "ashtray.",
+   "t0": 30.107,
+   "t1": 30.615,
+   "line": 11,
+   "speaker": "narrator"
+  },
+  {
+   "w": "Instead",
+   "t0": 30.899,
+   "t1": 31.224,
+   "line": 12,
+   "speaker": "narrator"
+  },
+  {
+   "w": "of",
+   "t0": 31.249,
+   "t1": 31.324,
+   "line": 12,
+   "speaker": "narrator"
+  },
+  {
+   "w": "yelling,",
+   "t0": 31.399,
+   "t1": 31.824,
+   "line": 12,
+   "speaker": "narrator"
+  },
+  {
+   "w": "the",
+   "t0": 31.924,
+   "t1": 31.974,
+   "line": 12,
+   "speaker": "narrator"
+  },
+  {
+   "w": "captain",
+   "t0": 32.024,
+   "t1": 32.399,
+   "line": 12,
+   "speaker": "narrator"
+  },
+  {
+   "w": "looks",
+   "t0": 32.449,
+   "t1": 32.649,
+   "line": 12,
+   "speaker": "narrator"
+  },
+  {
+   "w": "relieved.",
+   "t0": 32.699,
+   "t1": 33.29,
+   "line": 12,
+   "speaker": "narrator"
+  },
+  {
+   "w": "You",
+   "t0": 33.724,
+   "t1": 33.799,
+   "line": 13,
+   "speaker": "narrator"
+  },
+  {
+   "w": "see,",
+   "t0": 33.924,
+   "t1": 34.124,
+   "line": 13,
+   "speaker": "narrator"
+  },
+  {
+   "w": "the",
+   "t0": 34.314,
+   "t1": 34.389,
+   "line": 13,
+   "speaker": "narrator"
+  },
+  {
+   "w": "cigarette",
+   "t0": 34.464,
+   "t1": 35.014,
+   "line": 13,
+   "speaker": "narrator"
+  },
+  {
+   "w": "was",
+   "t0": 35.064,
+   "t1": 35.239,
+   "line": 13,
+   "speaker": "narrator"
+  },
+  {
+   "w": "never",
+   "t0": 35.314,
+   "t1": 35.539,
+   "line": 13,
+   "speaker": "narrator"
+  },
+  {
+   "w": "the",
+   "t0": 35.589,
+   "t1": 35.664,
+   "line": 13,
+   "speaker": "narrator"
+  },
+  {
+   "w": "real",
+   "t0": 35.739,
+   "t1": 36.039,
+   "line": 13,
+   "speaker": "narrator"
+  },
+  {
+   "w": "danger.",
+   "t0": 36.089,
+   "t1": 36.624,
+   "line": 13,
+   "speaker": "narrator"
+  },
+  {
+   "w": "Panicked",
+   "t0": 36.879,
+   "t1": 37.204,
+   "line": 14,
+   "speaker": "narrator"
+  },
+  {
+   "w": "smokers",
+   "t0": 37.254,
+   "t1": 37.704,
+   "line": 14,
+   "speaker": "narrator"
+  },
+  {
+   "w": "hide",
+   "t0": 37.779,
+   "t1": 38.029,
+   "line": 14,
+   "speaker": "narrator"
+  },
+  {
+   "w": "it",
+   "t0": 38.054,
+   "t1": 38.104,
+   "line": 14,
+   "speaker": "narrator"
+  },
+  {
+   "w": "in",
+   "t0": 38.129,
+   "t1": 38.229,
+   "line": 14,
+   "speaker": "narrator"
+  },
+  {
+   "w": "the",
+   "t0": 38.229,
+   "t1": 38.279,
+   "line": 14,
+   "speaker": "narrator"
+  },
+  {
+   "w": "closest",
+   "t0": 38.329,
+   "t1": 38.779,
+   "line": 14,
+   "speaker": "narrator"
+  },
+  {
+   "w": "hole:",
+   "t0": 38.829,
+   "t1": 39.379,
+   "line": 14,
+   "speaker": "narrator"
+  },
+  {
+   "w": "the",
+   "t0": 39.504,
+   "t1": 39.554,
+   "line": 14,
+   "speaker": "narrator"
+  },
+  {
+   "w": "trash",
+   "t0": 39.629,
+   "t1": 40.004,
+   "line": 14,
+   "speaker": "narrator"
+  },
+  {
+   "w": "bin.",
+   "t0": 40.079,
+   "t1": 40.408,
+   "line": 14,
+   "speaker": "narrator"
+  },
+  {
+   "w": "And",
+   "t0": 40.681,
+   "t1": 40.756,
+   "line": 15,
+   "speaker": "narrator"
+  },
+  {
+   "w": "that",
+   "t0": 40.781,
+   "t1": 40.956,
+   "line": 15,
+   "speaker": "narrator"
+  },
+  {
+   "w": "bin",
+   "t0": 41.006,
+   "t1": 41.231,
+   "line": 15,
+   "speaker": "narrator"
+  },
+  {
+   "w": "is",
+   "t0": 41.281,
+   "t1": 41.331,
+   "line": 15,
+   "speaker": "narrator"
+  },
+  {
+   "w": "stuffed",
+   "t0": 41.406,
+   "t1": 41.731,
+   "line": 15,
+   "speaker": "narrator"
+  },
+  {
+   "w": "with",
+   "t0": 41.756,
+   "t1": 41.881,
+   "line": 15,
+   "speaker": "narrator"
+  },
+  {
+   "w": "dry",
+   "t0": 41.931,
+   "t1": 42.256,
+   "line": 15,
+   "speaker": "narrator"
+  },
+  {
+   "w": "paper",
+   "t0": 42.306,
+   "t1": 42.556,
+   "line": 15,
+   "speaker": "narrator"
+  },
+  {
+   "w": "towels.",
+   "t0": 42.606,
+   "t1": 43.139,
+   "line": 15,
+   "speaker": "narrator"
+  },
+  {
+   "w": "One",
+   "t0": 43.373,
+   "t1": 43.573,
+   "line": 16,
+   "speaker": "narrator"
+  },
+  {
+   "w": "spark,",
+   "t0": 43.648,
+   "t1": 44.048,
+   "line": 16,
+   "speaker": "narrator"
+  },
+  {
+   "w": "and",
+   "t0": 44.108,
+   "t1": 44.183,
+   "line": 16,
+   "speaker": "narrator"
+  },
+  {
+   "w": "a",
+   "t0": 44.208,
+   "t1": 44.383,
+   "line": 16,
+   "speaker": "narrator"
+  },
+  {
+   "w": "fire",
+   "t0": 44.483,
+   "t1": 44.783,
+   "line": 16,
+   "speaker": "narrator"
+  },
+  {
+   "w": "starts",
+   "t0": 44.783,
+   "t1": 45.133,
+   "line": 16,
+   "speaker": "narrator"
+  },
+  {
+   "w": "inside",
+   "t0": 45.133,
+   "t1": 45.458,
+   "line": 16,
+   "speaker": "narrator"
+  },
+  {
+   "w": "the",
+   "t0": 45.483,
+   "t1": 45.533,
+   "line": 16,
+   "speaker": "narrator"
+  },
+  {
+   "w": "wall,",
+   "t0": 45.608,
+   "t1": 46.133,
+   "line": 16,
+   "speaker": "narrator"
+  },
+  {
+   "w": "where",
+   "t0": 46.258,
+   "t1": 46.383,
+   "line": 16,
+   "speaker": "narrator"
+  },
+  {
+   "w": "nobody",
+   "t0": 46.458,
+   "t1": 46.883,
+   "line": 16,
+   "speaker": "narrator"
+  },
+  {
+   "w": "can",
+   "t0": 46.933,
+   "t1": 47.083,
+   "line": 16,
+   "speaker": "narrator"
+  },
+  {
+   "w": "see",
+   "t0": 47.183,
+   "t1": 47.333,
+   "line": 16,
+   "speaker": "narrator"
+  },
+  {
+   "w": "it.",
+   "t0": 47.408,
+   "t1": 47.523,
+   "line": 16,
+   "speaker": "narrator"
+  },
+  {
+   "w": "And",
+   "t0": 47.796,
+   "t1": 47.896,
+   "line": 17,
+   "speaker": "narrator"
+  },
+  {
+   "w": "six",
+   "t0": 47.971,
+   "t1": 48.171,
+   "line": 17,
+   "speaker": "narrator"
+  },
+  {
+   "w": "miles",
+   "t0": 48.221,
+   "t1": 48.571,
+   "line": 17,
+   "speaker": "narrator"
+  },
+  {
+   "w": "up,",
+   "t0": 48.696,
+   "t1": 48.971,
+   "line": 17,
+   "speaker": "narrator"
+  },
+  {
+   "w": "there's",
+   "t0": 49.096,
+   "t1": 49.296,
+   "line": 17,
+   "speaker": "narrator"
+  },
+  {
+   "w": "nowhere",
+   "t0": 49.371,
+   "t1": 49.696,
+   "line": 17,
+   "speaker": "narrator"
+  },
+  {
+   "w": "to",
+   "t0": 49.721,
+   "t1": 49.796,
+   "line": 17,
+   "speaker": "narrator"
+  },
+  {
+   "w": "pull",
+   "t0": 49.846,
+   "t1": 50.046,
+   "line": 17,
+   "speaker": "narrator"
+  },
+  {
+   "w": "over.",
+   "t0": 50.146,
+   "t1": 50.489,
+   "line": 17,
+   "speaker": "narrator"
+  },
+  {
+   "w": "So",
+   "t0": 50.841,
+   "t1": 50.966,
+   "line": 18,
+   "speaker": "narrator"
+  },
+  {
+   "w": "engineers",
+   "t0": 51.041,
+   "t1": 51.591,
+   "line": 18,
+   "speaker": "narrator"
+  },
+  {
+   "w": "gave",
+   "t0": 51.641,
+   "t1": 51.866,
+   "line": 18,
+   "speaker": "narrator"
+  },
+  {
+   "w": "rule-breakers",
+   "t0": 51.941,
+   "t1": 52.641,
+   "line": 18,
+   "speaker": "narrator"
+  },
+  {
+   "w": "one",
+   "t0": 52.716,
+   "t1": 52.891,
+   "line": 18,
+   "speaker": "narrator"
+  },
+  {
+   "w": "safe",
+   "t0": 52.966,
+   "t1": 53.216,
+   "line": 18,
+   "speaker": "narrator"
+  },
+  {
+   "w": "place",
+   "t0": 53.266,
+   "t1": 53.666,
+   "line": 18,
+   "speaker": "narrator"
+  },
+  {
+   "w": "to",
+   "t0": 53.716,
+   "t1": 53.791,
+   "line": 18,
+   "speaker": "narrator"
+  },
+  {
+   "w": "put",
+   "t0": 53.841,
+   "t1": 53.966,
+   "line": 18,
+   "speaker": "narrator"
+  },
+  {
+   "w": "it",
+   "t0": 53.991,
+   "t1": 54.091,
+   "line": 18,
+   "speaker": "narrator"
+  },
+  {
+   "w": "out.",
+   "t0": 54.216,
+   "t1": 54.43,
+   "line": 18,
+   "speaker": "narrator"
+  },
+  {
+   "w": "That",
+   "t0": 54.81,
+   "t1": 54.985,
+   "line": 19,
+   "speaker": "narrator"
+  },
+  {
+   "w": "ashtray",
+   "t0": 55.16,
+   "t1": 55.685,
+   "line": 19,
+   "speaker": "narrator"
+  },
+  {
+   "w": "isn't",
+   "t0": 55.81,
+   "t1": 56.01,
+   "line": 19,
+   "speaker": "narrator"
+  },
+  {
+   "w": "for",
+   "t0": 56.06,
+   "t1": 56.16,
+   "line": 19,
+   "speaker": "narrator"
+  },
+  {
+   "w": "people",
+   "t0": 56.21,
+   "t1": 56.51,
+   "line": 19,
+   "speaker": "narrator"
+  },
+  {
+   "w": "who",
+   "t0": 56.535,
+   "t1": 56.61,
+   "line": 19,
+   "speaker": "narrator"
+  },
+  {
+   "w": "follow",
+   "t0": 56.71,
+   "t1": 57.035,
+   "line": 19,
+   "speaker": "narrator"
+  },
+  {
+   "w": "the",
+   "t0": 57.06,
+   "t1": 57.135,
+   "line": 19,
+   "speaker": "narrator"
+  },
+  {
+   "w": "rules.",
+   "t0": 57.21,
+   "t1": 57.781,
+   "line": 19,
+   "speaker": "narrator"
+  },
+  {
+   "w": "It's",
+   "t0": 57.982,
+   "t1": 58.132,
+   "line": 20,
+   "speaker": "narrator"
+  },
+  {
+   "w": "for",
+   "t0": 58.182,
+   "t1": 58.307,
+   "line": 20,
+   "speaker": "narrator"
+  },
+  {
+   "w": "the",
+   "t0": 58.307,
+   "t1": 58.407,
+   "line": 20,
+   "speaker": "narrator"
+  },
+  {
+   "w": "one",
+   "t0": 58.457,
+   "t1": 58.557,
+   "line": 20,
+   "speaker": "narrator"
+  },
+  {
+   "w": "who",
+   "t0": 58.607,
+   "t1": 58.682,
+   "line": 20,
+   "speaker": "narrator"
+  },
+  {
+   "w": "won't.",
+   "t0": 58.807,
+   "t1": 59.331,
+   "line": 20,
+   "speaker": "narrator"
+  }
+ ],
+ "lines": [
+  {
+   "i": 0,
+   "text": "Smoking on planes has been banned for decades.",
+   "beat": "HOOK",
+   "speaker": "narrator",
+   "t0": 0.12,
+   "t1": 2.851
+  },
+  {
+   "i": 1,
+   "text": "Yet by law, every airplane bathroom still needs an ashtray.",
+   "beat": "HOOK",
+   "speaker": "narrator",
+   "t0": 3.001,
+   "t1": 6.649
+  },
+  {
+   "i": 2,
+   "text": "But why?",
+   "beat": "HOOK",
+   "speaker": "narrator",
+   "t0": 6.849,
+   "t1": 7.745
+  },
+  {
+   "i": 3,
+   "text": "The signs say no smoking.",
+   "beat": "RULE",
+   "speaker": "narrator",
+   "t0": 8.095,
+   "t1": 9.844
+  },
+  {
+   "i": 4,
+   "text": "The captain says no smoking.",
+   "beat": "RULE",
+   "speaker": "narrator",
+   "t0": 9.944,
+   "t1": 11.672
+  },
+  {
+   "i": 5,
+   "text": "Even the toilet says no smoking.",
+   "beat": "RULE",
+   "speaker": "narrator",
+   "t0": 11.772,
+   "t1": 13.671
+  },
+  {
+   "i": 6,
+   "text": "The new flight attendant spots the ashtray and laughs.",
+   "beat": "SKEPTIC",
+   "speaker": "narrator",
+   "t0": 13.971,
+   "t1": 16.851
+  },
+  {
+   "i": 7,
+   "text": "An ashtray? Who's gonna use that?",
+   "beat": "SKEPTIC",
+   "speaker": "rookie",
+   "t0": 17.001,
+   "t1": 18.814
+  },
+  {
+   "i": 8,
+   "text": "That night, one passenger sneaks into the bathroom and lights up anyway.",
+   "beat": "ACTION",
+   "speaker": "narrator",
+   "t0": 19.214,
+   "t1": 23.459
+  },
+  {
+   "i": 9,
+   "text": "The smoke alarm screams.",
+   "beat": "CONSEQUENCE",
+   "speaker": "narrator",
+   "t0": 23.709,
+   "t1": 25.309
+  },
+  {
+   "i": 10,
+   "text": "The crew bang on the door.",
+   "beat": "CONSEQUENCE",
+   "speaker": "narrator",
+   "t0": 25.409,
+   "t1": 27.052
+  },
+  {
+   "i": 11,
+   "text": "He opens it, and the cigarette is crushed out in the ashtray.",
+   "beat": "CONSEQUENCE",
+   "speaker": "narrator",
+   "t0": 27.202,
+   "t1": 30.615
+  },
+  {
+   "i": 12,
+   "text": "Instead of yelling, the captain looks relieved.",
+   "beat": "CONSEQUENCE",
+   "speaker": "narrator",
+   "t0": 30.815,
+   "t1": 33.29
+  },
+  {
+   "i": 13,
+   "text": "You see, the cigarette was never the real danger.",
+   "beat": "PIVOT",
+   "speaker": "narrator",
+   "t0": 33.64,
+   "t1": 36.624
+  },
+  {
+   "i": 14,
+   "text": "Panicked smokers hide it in the closest hole: the trash bin.",
+   "beat": "MECHANISM",
+   "speaker": "narrator",
+   "t0": 36.824,
+   "t1": 40.408
+  },
+  {
+   "i": 15,
+   "text": "And that bin is stuffed with dry paper towels.",
+   "beat": "MECHANISM",
+   "speaker": "narrator",
+   "t0": 40.558,
+   "t1": 43.139
+  },
+  {
+   "i": 16,
+   "text": "One spark, and a fire starts inside the wall, where nobody can see it.",
+   "beat": "MECHANISM",
+   "speaker": "narrator",
+   "t0": 43.289,
+   "t1": 47.523
+  },
+  {
+   "i": 17,
+   "text": "And six miles up, there's nowhere to pull over.",
+   "beat": "MECHANISM",
+   "speaker": "narrator",
+   "t0": 47.673,
+   "t1": 50.489
+  },
+  {
+   "i": 18,
+   "text": "So engineers gave rule-breakers one safe place to put it out.",
+   "beat": "MECHANISM",
+   "speaker": "narrator",
+   "t0": 50.739,
+   "t1": 54.43
+  },
+  {
+   "i": 19,
+   "text": "That ashtray isn't for people who follow the rules.",
+   "beat": "BUTTON",
+   "speaker": "narrator",
+   "t0": 54.73,
+   "t1": 57.781
+  },
+  {
+   "i": 20,
+   "text": "It's for the one who won't.",
+   "beat": "BUTTON",
+   "speaker": "narrator",
+   "t0": 57.881,
+   "t1": 59.331
+  }
+ ],
+ "visemes": [
+  {
+   "t0": 17.07,
+   "t1": 17.12,
+   "open": true,
+   "ph": "\u0250",
+   "speaker": "rookie"
+  },
+  {
+   "t0": 17.12,
+   "t1": 17.17,
+   "open": false,
+   "ph": "n",
+   "speaker": "rookie"
+  },
+  {
+   "t0": 17.32,
+   "t1": 17.37,
+   "open": true,
+   "ph": "\u00e6",
+   "speaker": "rookie"
+  },
+  {
+   "t0": 17.37,
+   "t1": 17.445,
+   "open": false,
+   "ph": "\u0283",
+   "speaker": "rookie"
+  },
+  {
+   "t0": 17.445,
+   "t1": 17.495,
+   "open": false,
+   "ph": "t",
+   "speaker": "rookie"
+  },
+  {
+   "t0": 17.495,
+   "t1": 17.57,
+   "open": false,
+   "ph": "\u0279",
+   "speaker": "rookie"
+  },
+  {
+   "t0": 17.57,
+   "t1": 17.645,
+   "open": true,
+   "ph": "e",
+   "speaker": "rookie"
+  },
+  {
+   "t0": 17.645,
+   "t1": 17.77,
+   "open": true,
+   "ph": "\u026a",
+   "speaker": "rookie"
+  },
+  {
+   "t0": 17.87,
+   "t1": 17.895,
+   "open": false,
+   "ph": "h",
+   "speaker": "rookie"
+  },
+  {
+   "t0": 17.92,
+   "t1": 17.945,
+   "open": true,
+   "ph": "u",
+   "speaker": "rookie"
+  },
+  {
+   "t0": 17.995,
+   "t1": 18.02,
+   "open": false,
+   "ph": "z",
+   "speaker": "rookie"
+  },
+  {
+   "t0": 18.045,
+   "t1": 18.07,
+   "open": false,
+   "ph": "\u0261",
+   "speaker": "rookie"
+  },
+  {
+   "t0": 18.095,
+   "t1": 18.12,
+   "open": true,
+   "ph": "\u0259",
+   "speaker": "rookie"
+  },
+  {
+   "t0": 18.12,
+   "t1": 18.17,
+   "open": false,
+   "ph": "n",
+   "speaker": "rookie"
+  },
+  {
+   "t0": 18.17,
+   "t1": 18.195,
+   "open": true,
+   "ph": "\u0259",
+   "speaker": "rookie"
+  },
+  {
+   "t0": 18.245,
+   "t1": 18.27,
+   "open": false,
+   "ph": "j",
+   "speaker": "rookie"
+  },
+  {
+   "t0": 18.295,
+   "t1": 18.32,
+   "open": true,
+   "ph": "u",
+   "speaker": "rookie"
+  },
+  {
+   "t0": 18.37,
+   "t1": 18.42,
+   "open": false,
+   "ph": "s",
+   "speaker": "rookie"
+  },
+  {
+   "t0": 18.47,
+   "t1": 18.52,
+   "open": false,
+   "ph": "\u00f0",
+   "speaker": "rookie"
+  },
+  {
+   "t0": 18.62,
+   "t1": 18.695,
+   "open": true,
+   "ph": "\u00e6",
+   "speaker": "rookie"
+  },
+  {
+   "t0": 18.695,
+   "t1": 18.814,
+   "open": false,
+   "ph": "t",
+   "speaker": "rookie"
+  }
+ ]
+}
